@@ -1,0 +1,12 @@
+import AuthLayout from "../components/Layouts/AuthLayout";
+import FormSignIn from "../components/Fragments/FormSignIn";
+
+function SignInPage() {
+  return (
+    <AuthLayout>
+      <FormSignIn />
+    </AuthLayout>
+  );
+}
+
+export default SignInPage;
